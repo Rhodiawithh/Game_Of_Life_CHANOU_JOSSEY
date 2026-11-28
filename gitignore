@@ -1,0 +1,14 @@
+# Compiled files
+*.o
+*.obj
+lifegame
+lifegame.exe
+
+# Generated output
+result.txt
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
