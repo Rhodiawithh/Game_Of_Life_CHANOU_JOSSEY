@@ -21,20 +21,12 @@ ECE ING4 – Advanced C project.
 |---|---|
 | `main.c` | Command line, main loop, timing statistics |
 | `world.c` / `world.h` | Bit-packed grid, Conway's rules, boundaries |
-| `io.c` / `io.h` | Load, save and display the grid |
+| `grid.c` / `grid.h` | Load, save and display the grid |
 | `timing.c` / `timing.h` | Time measurement |
 | `Makefile` | Compilation rules |
 | `patterns/` | Example input patterns |
 | `report/` | Project report |
 
-## Build
-
-```
-make          # compile
-make clean    # delete the compiled files
-```
-
-On Windows, use MinGW or WSL.
 
 ## Run
 
